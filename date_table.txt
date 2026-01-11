@@ -1,4 +1,4 @@
-Create a date table in power bi
+**Create a date table in power bi**
 
 Step 1: Open Power BI Desktop
 Ensure that you have Power BI Desktop installed and your data model or report is open.
